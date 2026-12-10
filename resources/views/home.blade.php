@@ -23,7 +23,7 @@
         </div>
 
         <!-- Top Bar: Logo + Profile Button -->
-        <div class="flex items-center justify-between relative z-10 mb-6">
+        <div class="flex items-center justify-between relative z-20 mb-6">
             <!-- SIP Logo -->
             <div class="flex items-center gap-2">
                 <div class="w-9 h-9 flex items-center justify-center">
